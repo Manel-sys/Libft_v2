@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_print_str.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: manferre <manferre@student.42lisboa.com>   +#+  +:+       +#+        */
+/*   By: manferre <manferre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 18:09:54 by manferre          #+#    #+#             */
-/*   Updated: 2026/04/01 12:50:40 by manferre         ###   ########.fr       */
+/*   Updated: 2026/12/04 20:10:19 by manferre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,7 +62,7 @@ int	ft_print_str(char *str, t_flags flags)
 		if (flags.precision >= 6)
 			str = "(null)";
 		else
-			str = "";		
+			str = "";
 	}
 	len = ft_get_str_len(str, flags);
 	count += ft_left_padding(str, flags);

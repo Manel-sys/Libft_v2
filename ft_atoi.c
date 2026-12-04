@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: manferre <manferre@student.42lisboa.com>   +#+  +:+       +#+        */
+/*   By: manferre <manferre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 01:14:53 by manferre          #+#    #+#             */
-/*   Updated: 2025/10/22 22:01:16 by manferre         ###   ########.fr       */
+/*   Updated: 2026/12/04 20:09:30 by manferre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ static int	ft_isspace(int c)
 
 int	ft_atoi(const char *nptr)
 {
-	int		result;
+	long	result;
 	int		sign;
 	size_t	i;
 
@@ -41,5 +41,5 @@ int	ft_atoi(const char *nptr)
 		result = result * 10 + (nptr[i] - '0');
 		i++;
 	}
-	return (result * sign);
+	return ((int)(result * sign));
 }
